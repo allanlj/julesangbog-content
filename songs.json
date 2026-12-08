@@ -1,0 +1,1036 @@
+{
+  "items": [
+    {
+      "id": 1,
+      "title": "Barn Jesus i en krybbe lå",
+      "author": "H. C. Andersen",
+      "year": "1832",
+      "lyrics": [
+        {
+          "number": 1,
+          "text": "Barn Jesus i en krybbe lå,\nskønt Himlen var hans eje.\nHans pude her blev hø og strå,\nmørkt var det om hans leje!\nMen stjernen over huset stod,\nog oksen kyssed barnets fod.\nHalleluja! Halleluja! Barn Jesus!"
+        },
+        {
+          "number": 2,
+          "text": "Hver sorgfuld sjæl, bliv karsk og glad,\nryst af din tunge smerte,\net barn er født i Davids stad\ntil trøst for hvert et hjerte.\nTil barnet vil vi stige ind\nog blive børn i sjæl og sind.\nHalleluja! Halleluja! Barn Jesus!"
+        }
+      ],
+      "melody": "barn_jesus",
+      "audio": "barn_jesus.mp3",
+      "tags": [
+        "boerne"
+      ],
+      "popular": false
+    },
+    {
+      "id": 2,
+      "title": "Blomstre som en rosengård",
+      "author": "N. F. S. Grundtvig",
+      "year": "1837",
+      "lyrics": [
+        {
+          "number": 1,
+          "text": "Blomstre som en rosengård\nskal de øde vange,\nblomstre i et gyldenår\nunder fuglesange,\nmødes skal i stråledans\nLibanons og Karmels glans,\nSarons yndigheder."
+        },
+        {
+          "number": 2,
+          "text": "Ryste mer ej noget knæ,\ningens hænder synke,\nskyde hvert udgået træ,\nglatte sig hver rynke,\nrejse sig det faldne mod,\nrinde let uroligt blod,\nfrygt og sorg forsvinde!"
+        },
+        {
+          "number": 3,
+          "text": "Herren kommer, Gud med os,\ntroen på ham bier,\nbyde skal han fjenden trods,\nsom sit folks befrier;\nalt betales på ét bræt:\nfjenden sker sin fulde ret,\nfolket dobbelt nåde."
+        },
+        {
+          "number": 4,
+          "text": "Skæres for den sorte stær\nskal da øjne mange,\ndøve øren, fjern og nær,\nhøre frydesange,\nsom en hind da springer halt,\nstammer, som for målløs gjaldt,\nløfter klart sin stemme."
+        },
+        {
+          "number": 5,
+          "text": "Så i Herrens helligdom\ngrant Esajas spå'de,\ntiden randt, og dagen kom\nmed Guds lys og nåde,\nmed den Guds og Davids søn,\nsom gør end, i lys og løn,\nparadis af ørke."
+        },
+        {
+          "number": 6,
+          "text": "Ære med vor høje drot,\nmed hans Ånd tillige!\nSammen de gør alting godt\ni vort himmerige,\ndøve, selv på gravsens bred,\nøren får at høre med,\nstummes læber sjunge."
+        },
+        {
+          "number": 7,
+          "text": "Højt bebude gyldenår\nglade nytårssange:\nBlomstre som en rosengård\nskal de øde vange,\nmødes skal i stråledans\nLibanons og Karmels glans,\nSarons yndigheder!"
+        }
+      ],
+      "melody": "blomstre_rosengaard",
+      "audio": "blomstre_rosengaard.mp3",
+      "tags": [
+        "klassiske_salmer"
+      ],
+      "popular": false
+    },
+    {
+      "id": 3,
+      "title": "Dejlig er den himmel blå",
+      "author": "N.F.S. Grundtvig",
+      "year": "1810",
+      "lyrics": [
+        {
+          "number": 1,
+          "text": "Dejlig er den himmel blå\nlyst det er at se derpå\nhvor de gyldne stjerner blinke\nhvor de smile, hvor de vinke\nos fra jorden op til sig\nos fra jorden op til sig."
+        },
+        {
+          "number": 2,
+          "text": "Det var midt i julenat\nhver en stjerne glimted mat\nmen med et, der blev at skue\nen så klar på himlens bue\nsom en lille stjernesol,\nsom en lille stjernesol."
+        },
+        {
+          "number": 3,
+          "text": "Når den stjerne lys og blid\nsig lod se ved midnatstid\nvar det sagn fra gamle dage\nat en konge uden mage\nskulle fødes på vor jord.\nskulle fødes på vor jord."
+        },
+        {
+          "number": 4,
+          "text": "Vise mænd fra Østerland\ndrog i verden ud på stand\nfor den konge at oplede\nfor den konge at tilbede\nsom var født i samme stund,\nsom var født i samme stund."
+        },
+        {
+          "number": 5,
+          "text": "De ham fandt i Davids hjem\nde ham fandt i Betlehem,\nuden spir og kongekrone\ndér kun sad en fattig kone\nvugged barnet i sit skød,\nvugged barnet i sit skød."
+        },
+        {
+          "number": 6,
+          "text": "Stjernen ledte vise mænd\ntil Vorherre Kristus hen\nvi har og en ledestjerne\nog når vi den følge gerne,\nkomme vi til Jesus Krist,\nkomme vi til Jesus Krist."
+        },
+        {
+          "number": 7,
+          "text": "Denne stjerne lys og mild,\nsom kan aldrig lede vild,\ner hans guddoms-ord det klare\nsom han os lod åbenbare\ntll at lyse på vor jord,\ntll at lyse på vor jord."
+        }
+      ],
+      "melody": "dejlig_himmelblaa",
+      "audio": "dejlig_himmelblaa.mp3",
+      "tags": [
+        "klassiske_salmer"
+      ],
+      "popular": false
+    },
+    {
+      "id": 4,
+      "title": "Dejlig er jorden",
+      "author": "B. S. Ingemann",
+      "year": "1850",
+      "lyrics": [
+        {
+          "number": 1,
+          "text": "Dejlig er jorden,\nprægtig er Guds himmel,\nskøn er sjælenes pilgrimsgang!\nGennem de fagre\nriger på jorden\ngå vi til paradis med sang!"
+        },
+        {
+          "number": 2,
+          "text": "Tider skal komme,\ntider skal henrulle,\nslægt skal følge slægters gang.\nAldrig forstummer\ntonen fra himlen\ni sjælens glade pilgrimssang."
+        },
+        {
+          "number": 3,
+          "text": "Englene sang den\nførst for markens hyrder,\nskønt fra sjæl til sjæl det lød:\nFred over jorden!\nMenneske, fryd dig,\nos er en evig frelser fød!"
+        }
+      ],
+      "melody": "dejlig_jorden",
+      "audio": "dejlig_jorden.mp3",
+      "tags": [
+        "rundt_om_traet",
+        "klassiske_salmer"
+      ],
+      "popular": true
+    },
+    {
+      "id": 5,
+      "title": "Den yndigste rose er funden",
+      "author": "H. A. Brorson",
+      "year": "1732",
+      "lyrics": [
+        {
+          "number": 1,
+          "text": "Den yndigste rose er funden,\nblandt stiveste torne oprunden,\nvor Jesus, den dejligste pode,\nblandt syndige mennesker gro'de."
+        },
+        {
+          "number": 2,
+          "text": "Alt siden vi tabte den ære,\nGuds billedes frugter at bære,\nvar verden forvildet og øde,\nvi alle i synden bortdøde."
+        },
+        {
+          "number": 3,
+          "text": "Da lod Gud en rose opskyde\nog sæden omsider frembryde,\nat rense og ganske forsøde\nvor slægts den fordærvede grøde."
+        },
+        {
+          "number": 4,
+          "text": "Al verden nu burde sig fryde,\nmed salmer mangfoldig udbryde,\nmen mangen har aldrig fornummen,\nat rosen i verden er kommen."
+        },
+        {
+          "number": 5,
+          "text": "Forhærdede tidsel-gemytter,\nSå stive som torne og støtter,\nhvi holde I eder så ranke\ni stoltheds fordærvede tanke."
+        },
+        {
+          "number": 6,
+          "text": "Ak, søger de ydmyge steder,\ni støvet for frelseren græder,\nså få I vor Jesus i tale,\nthi roserne vokse i dale."
+        },
+        {
+          "number": 7,
+          "text": "Min Jesus, du altid skal være\nmit smykke, min rose og ære,\nde giftige lyster du døder\nog korset så liflig forsøder."
+        },
+        {
+          "number": 8,
+          "text": "Lad verden mig alting betage,\nlad tornene rive og nage,\nlad hjertet kun dåne og briste,\nmin rose jeg aldrig vil miste."
+        }
+      ],
+      "melody": "den_yndigste",
+      "audio": "den_yndigste.mp3",
+      "tags": [
+        "klassiske_salmer"
+      ],
+      "popular": false
+    },
+    {
+      "id": 6,
+      "title": "Det kimer nu til julefest",
+      "author": "N. F. S. Grundtvig",
+      "year": "1817",
+      "lyrics": [
+        {
+          "number": 1,
+          "text": "Det kimer nu til julefest,\ndet kimer for den høje gæst,\nsom steg til lave hytter ned\nmed nytårsgaver: fryd og fred."
+        },
+        {
+          "number": 2,
+          "text": "O, kommer med til Davids by,\nhvor engle sjunger under sky;\no, ganger med på marken ud,\nhvor hyrder hører nyt fra Gud!"
+        },
+        {
+          "number": 3,
+          "text": "Og lad os gå med stille sind\nsom hyrderne til barnet ind,\nmed glædestårer takke Gud\nfor miskundhed og nådesbud!"
+        },
+        {
+          "number": 4,
+          "text": "O Jesus, verden vid og lang\ntil vugge var dig dog for trang,\nfor ringe, om med guld tilredt\nog perlestukken, silkebredt."
+        },
+        {
+          "number": 5,
+          "text": "Men verdens ære, magt og guld\nfor dig er ikkun støv og muld;\ni krybben lagt, i klude svøbt,\net himmelsk liv du har mig købt."
+        },
+        {
+          "number": 6,
+          "text": "Velan, min sjæl, så vær nu glad,\nog hold din jul i Davids stad,\nja, pris din Gud i allen stund\nmed liflig sang af hjertens grund!"
+        },
+        {
+          "number": 7,
+          "text": "Ja, sjunge hver, som sjunge kan:\nNu tændes lys i skyggers land,\nog ret som midnatshanen gol,\nblev Jakobs stjerne til en sol!"
+        },
+        {
+          "number": 8,
+          "text": "Nu kom han, patriarkers håb,\nmed flammeord og himmeldåb;\nog barnet tyder nu i vang,\nhvad David dunkelt så og sang."
+        },
+        {
+          "number": 9,
+          "text": "Kom, Jesus, vær min hyttegæst,\nhold selv i os din julefest,\nda skal med Davidsharpens klang\ndig takke højt vor nytårssang!"
+        }
+      ],
+      "melody": "det_kimer_nu",
+      "audio": "det_kimer_nu.mp3",
+      "tags": [
+        "klassiske_salmer"
+      ],
+      "popular": true
+    },
+    {
+      "id": 7,
+      "title": "En rose så jeg skyde",
+      "author": "Thomas Laub",
+      "year": "1920",
+      "lyrics": [
+        {
+          "number": 1,
+          "text": "En rose så jeg skyde\nop af den frosne jord,\nalt som os fordum spåde\nprofetens trøsteord.\nDen rose spired frem\nmidt i den kolde vinter\nom nat ved Bethlehem."
+        },
+        {
+          "number": 2,
+          "text": "For rosen nu jeg kvæder\nomkap med Himlens hær:\nen jomfru var hans moder,\nMaria ren og skær.\nI ham brød lyset frem\nmidt i den mørke vinter\nom nat ved Bethlehem."
+        },
+        {
+          "number": 3,
+          "text": "Den rose fin og lille\nhar dejlig duft og skær,\nden lyse for os ville\nog sprede mørket her.\nI sandhed mand og Gud,\naf syndens nød og pine\nhan nådig hjalp os ud."
+        }
+      ],
+      "melody": "en_rose_skyd",
+      "audio": "en_rose_skyd.mp3",
+      "tags": [
+        "klassiske_salmer"
+      ],
+      "popular": false
+    },
+    {
+      "id": 8,
+      "title": "Et barn er født i Bethlehem",
+      "author": "N. F. S. Grundtvig",
+      "year": "1820",
+      "lyrics": [
+        {
+          "number": 1,
+          "text": "Et barn er født i Bethlehem,\n- Bethlehem,\nthi glæder sig Jerusalem.\nHalleluja, halleluja!"
+        },
+        {
+          "number": 2,
+          "text": "En fattig jomfru sad i løn\n- sad i løn\nog fødte himlens kongesøn.\nHalleluja, halleluja!"
+        },
+        {
+          "number": 3,
+          "text": "Han lagdes i et krybberum,\n- krybberum,\nGuds engle sang med fryd derom.\nHalleluja, halleluja!"
+        },
+        {
+          "number": 4,
+          "text": "Og østens vise ofred der\n- ofred der\nGuld, røgelse og myrra skær.\nHalleluja, halleluja!"
+        },
+        {
+          "number": 5,
+          "text": "Forvunden er nu al vor nød,\n- al vor nød,\nos er i dag en frelser fød.\nHalleluja, halleluja!"
+        },
+        {
+          "number": 6,
+          "text": "Guds kære børn vi blev påny,\n- blev påny,\nskal holde jul i himmelby.\nHalleluja, halleluja!"
+        },
+        {
+          "number": 7,
+          "text": "På stjernetæpper lyseblå\n- lyseblå\nskal glade vi til kirke gå.\nHalleluja, halleluja!"
+        },
+        {
+          "number": 8,
+          "text": "Guds engle der os lære brat,\n- lære brat,\nat synge, som de sang i nat.\nHalleluja, halleluja!"
+        },
+        {
+          "number": 9,
+          "text": "Da vorde engle vi som de,\n- vi som de,\nGuds milde ansigt skal vi se.\nHalleluja, halleluja!"
+        },
+        {
+          "number": 10,
+          "text": "Ham være pris til evig tid\n- evig tid\nfor frelser bold og broder blid!\nHalleluja, halleluja!"
+        }
+      ],
+      "melody": "et_barn_er",
+      "audio": "et_barn_er.mp3",
+      "tags": [
+        "klassiske_salmer"
+      ],
+      "popular": true
+    },
+    {
+      "id": 9,
+      "title": "Et lidet barn så lysteligt",
+      "author": "N. F. S. Grundtvig",
+      "year": "1843",
+      "lyrics": [
+        {
+          "number": 1,
+          "text": "Et lidet barn så lysteligt\nblev af en jomfru båret,\nej før, ej siden hørtes sligt,\nmen kun i jubelåret,\ni tidens fylde, da Guds Søn\npå jord sig fandt en moder skøn,\nlod uden synd sig føde,\nfornedrede sig til de små,\nså de kan ham til broder få,\nden Himlens morgenrøde."
+        },
+        {
+          "number": 2,
+          "text": "Højlovet i al evighed\nskal Jesus Kristus være,\nog når for ham vi knæle ned,\ndet er Gud Faders ære,\nog når vor lovsang, altid ny,\nfra jord sig svinger let i sky\nmed glade juletoner,\nvort fattige halleluja\nmed salig fryd istemmes da\naf engles millioner."
+        }
+      ],
+      "melody": "et_lidet_barn",
+      "audio": "et_lidet_barn.mp3",
+      "tags": [
+        "klassiske_salmer"
+      ],
+      "popular": false
+    },
+    {
+      "id": 10,
+      "title": "Forunderligt at sige",
+      "author": "N. F. S. Grundtvig",
+      "year": "1837",
+      "lyrics": [
+        {
+          "number": 1,
+          "text": "Forunderligt at sige\nog sært at tænke på,\nat kongen til Guds rige\ni stalden fødes må,\nat himlens lys og ære,\ndet levende Guds ord,\nskal husvild blandt os være,\nsom armods søn på jord!"
+        },
+        {
+          "number": 2,
+          "text": "Selv spurven har sin rede,\nkan bygge dér og bo,\nen svale ej tør lede\nom nattely og ro.\nDe vilde dyr i hule\nhar hver sin egen vrå, -\nskal sig min frelser skjule\ni fremmed stald på strå?"
+        },
+        {
+          "number": 3,
+          "text": "Nej, kom, jeg vil oplukke\nmit hjerte, sjæl og sind,\nja bede, synge, sukke:\nKom, Jesus, kom herind!\nDet er ej fremmed bolig,\ndu den har dyre købt!\nHer skal du hvile rolig\ni kærligheden svøbt."
+        }
+      ],
+      "melody": "forunderligt",
+      "audio": "forunderligt.mp3",
+      "tags": [
+        "klassiske_salmer"
+      ],
+      "popular": false
+    },
+    {
+      "id": 11,
+      "title": "Fra Himlen kom en engel klar",
+      "author": "N. F. S. Grundtvig",
+      "year": "1837",
+      "lyrics": [
+        {
+          "number": 1,
+          "text": "Fra Himlen kom en engel klar,\nfor hyrders øjne åbenbar,\nhan sang så sødt: Nu giver agt\npå barnet svøbt, i krybben lagt!"
+        },
+        {
+          "number": 2,
+          "text": "I Betlehem, i Davids stad,\nsom skrevet står på spådomsblad,\nder fødtes han, den Herre bold,\nsom er al verdens sol og skjold."
+        },
+        {
+          "number": 3,
+          "text": "Det er den Herre Jesus Krist,\nog juble må I nu for vist,\nthi ét er blevet Gud og mand,\nså eders broder er nu han."
+        },
+        {
+          "number": 4,
+          "text": "Hvad mægter nu vel synd og død!\nGud er med eder i al nød,\nlad storme nu al Helveds magt,\nGuds Søn med eder står i pagt!"
+        },
+        {
+          "number": 5,
+          "text": "Slå nu til ham kun al jer lid,\nhan svigter ej til evig tid!\nSå lad kun komme, hvo der vil,\nhans overmand er dog ej til."
+        },
+        {
+          "number": 6,
+          "text": "Lad fnyse her, lad rase hist!\nGuds slægt dog sejre må til sidst.\nSå tak da Gud af hjertens grund,\ntålmodig, glad i allen stund!"
+        }
+      ],
+      "melody": "fra_himlen_kom",
+      "audio": "fra_himlen_kom.mp3",
+      "tags": [
+        "klassiske_salmer"
+      ],
+      "popular": false
+    },
+    {
+      "id": 12,
+      "title": "Glade jul, dejlige jul",
+      "author": "B. S. Ingemann",
+      "year": "1850",
+      "lyrics": [
+        {
+          "number": 1,
+          "text": "Glade jul, dejlige jul,\nengle daler ned i skjul!\nHid de flyver med paradisgrønt,\nhvor de ser, hvad for Gud er kønt,\nlønlig iblandt os de går,\n- lønlig iblandt os de går!"
+        },
+        {
+          "number": 2,
+          "text": "Julefryd, evige fryd,\nhellig sang med himmelsk lyd!\nDet er englene, hyrderne så,\ndengang Herren i krybben lå,\nevig er englenes sang,\n- evig er englenes sang."
+        },
+        {
+          "number": 3,
+          "text": "Fred på jord, fryd på jord,\nJesusbarnet blandt os bor!\nEngle sjunger om barnet så smukt,\nhan har Himmerigs dør oplukt,\nsalig er englenes sang,\n- salig er englenes sang."
+        },
+        {
+          "number": 4,
+          "text": "Salig fred, himmelsk fred\ntoner julenat herned!\nEngle bringer til store og små\nbud om ham, som i krybben lå;\nfryd dig, hver sjæl, han har frelst,\n- fryd dig, hver sjæl, han har frelst!"
+        }
+      ],
+      "melody": "glade_jul",
+      "audio": "glade_jul.mp3",
+      "tags": [
+        "rundt_om_traet",
+        "klassiske_salmer"
+      ],
+      "popular": true
+    },
+    {
+      "id": 13,
+      "title": "Her kommer, Jesus, dine små",
+      "author": "H. A. Brorson",
+      "year": "1732",
+      "lyrics": [
+        {
+          "number": 1,
+          "text": "Her kommer, Jesus, dine små,\ntil dig i Betlehem at gå,\noplys enhver i sjæl og sind\nat finde vejen til dig ind."
+        },
+        {
+          "number": 2,
+          "text": "Vi løber dig med sang imod\nog kysser støvet for din fod,\no salig stund, o klare nat,\nda du blev født, vor sjæleskat!"
+        },
+        {
+          "number": 3,
+          "text": "Velkommen fra din himmelsal\ntil denne verdens tåredal,\nhvor man dig intet andet bød\nend stald og krybbe, kors og død."
+        },
+        {
+          "number": 4,
+          "text": "Men Jesus, ak, hvor går det til\nat dog så få betænke vil\nden inderlige kærlighed,\nsom drog dig til vor jammer ned?"
+        },
+        {
+          "number": 5,
+          "text": "Så drag os ganske til dig hen,\no Jesus, du vor sjæleven,\nat hver af os så inderlig\ni troen må omfavne dig."
+        },
+        {
+          "number": 6,
+          "text": "Lad verden ej med al sin magt\nos rokke fra vor dåbes pagt,\nmen giv, at al vor længsel må\ntil dig, til dig alene stå!"
+        },
+        {
+          "number": 7,
+          "text": "Så skal det ske, at vi engang,\nblandt alle helgens frydesang\ni himlens søde paradis\nskal prise dig på englevis."
+        },
+        {
+          "number": 8,
+          "text": "Her står vi nu i flok og rad\nom dig, vort skønne hjerteblad!\nAk, hjælp at vi og alle må\ni himlen for din trone stå!"
+        }
+      ],
+      "melody": "her_kommer_jesus",
+      "audio": "her_kommer_jesus.mp3",
+      "tags": [
+        "boerne"
+      ],
+      "popular": false
+    },
+    {
+      "id": 14,
+      "title": "Hjerte, løft din glædes vinger",
+      "author": "Paul Gerhardt",
+      "year": "1653",
+      "lyrics": [
+        {
+          "number": 1,
+          "text": "Hjerte, løft din glædes vinger!\nJulefest\nallerbedst\nenglesangen klinger!\nHør det, hør de toner søde\nhimlen lydt\nmelder nyt\nKristus lod sig føde"
+        },
+        {
+          "number": 2,
+          "text": "Guddomshelten af sit kammer\ngår i dag\nså vor sag\nbliver fryd for jammer!\nGud som mand på jord vil træde,\nDavids søn\nGud i løn\ni vort kød sig klæde!"
+        },
+        {
+          "number": 3,
+          "text": "Gud, hvor Fader gav i nåde\ndenne nat\nos en skat,\nherlig over måde.\nFor at frelse os af nøden\nsteg herned\nkærlighed,\nstærkere end døden."
+        },
+        {
+          "number": 4,
+          "text": "I et krybberum denhviler\nvinker blid:\nKommer hid!\nhimmelsk barnet smiler:\n'Kast din byrde, kære broder!\nvær ved mod\njeg har bod\nsønnen af din moder!'"
+        },
+        {
+          "number": 5,
+          "text": "I, som tunge stier træde\nstands og hør\nher er dør\ntil den sande glæde\nog i huset inden føre\ntrøstes med\nsalig fred\ningen sorg tør røre."
+        },
+        {
+          "number": 6,
+          "text": "Er i fattige og arme\nind kun stig\nhan er rig\nog har hjertevarme!\nFyldt af forråd er hans lade,\nog han huld\nskifter guld\nsom gør hjerter glade!"
+        },
+        {
+          "number": 7,
+          "text": "Nu, så lad til ham os fare\nmange, få\nstore små\ni en samlet skare!\nIngen tør ved rejsen gyse\nJesu navn\nsom en bavn\nvil på vejen lyse."
+        }
+      ],
+      "melody": "hjerte_loeft",
+      "audio": "hjerte_loeft.mp3",
+      "tags": [
+        "klassiske_salmer"
+      ],
+      "popular": false
+    },
+    {
+      "id": 15,
+      "title": "Højt fra træets grønne top",
+      "author": "Peter Faber",
+      "year": "1848",
+      "lyrics": [
+        {
+          "number": 1,
+          "text": "Højt fra træets grønne top\nstråler juleglansen\nspillemand, spil lystigt op\nnu begynder dansen.\nLæg nu smukt din hånd i min\nikke rør ved den rosin!\nFørst skal træet vises\nsiden skal det spises."
+        },
+        {
+          "number": 2,
+          "text": "Se, børnlil, nu går det godt\nI forstår at trave,\nlad den lille Signe blot\nfå sin julegave.\nLøs kun selv det røde bånd!\nHvor du ryster på din hånd\nNår du strammer garnet,\nkvæler du jo barnet!"
+        },
+        {
+          "number": 3,
+          "text": "Peter har den gren så kær,\nhvorpå trommen hænger\nhvergang han den kommer nær\nvil han ikke længere.\nHvad du ønsker, skal du få\nnår jeg blot kan stole på\nat du ej vil tromme\nfør min sang er omme."
+        },
+        {
+          "number": 4,
+          "text": "Anna, hun har ingen ro\nfør hun får sin pakke\nfire alen merino\ntil en vinterfrakke.\nBarn, du blir mig altfor dyr\nmen da du så propert syr\nsparer vi det atter,\nikke sandt, min datter?"
+        },
+        {
+          "number": 5,
+          "text": "Denne fane ny og god\ngiver jeg til Henrik.\nDu er stærk og du har mod\ndu skal være fændrik.\nHvor han svinger fanen kækt\nBørn, I skylder ham respekt\nvid, det er en ære,\nDannebrog at bære."
+        },
+        {
+          "number": 6,
+          "text": "O, hvor er den blød og rar\nsikken dejlig hue!\nDen skal sikre bedstefar\nimod frost og snue.\nLotte, hun kan være stolt\ntænk jer, hun har garnet holdt!\nDet kan Hanne ikke,\nhun kan bare strikke."
+        },
+        {
+          "number": 7,
+          "text": "Børn, nu er jeg bleven træt\nog I får ej mere.\nModer er i køkkenet,\nnu skal hun traktere.\nDerfor får hun denne pung,\nløft engang, hvor den er tung!\nJulen varer længe,\nkoster mange penge."
+        }
+      ],
+      "melody": "hojt_fra_traet",
+      "audio": "hojt_fra_traet.mp3",
+      "tags": [
+        "rundt_om_traet",
+        "klassiske_salmer"
+      ],
+      "popular": true
+    },
+    {
+      "id": 16,
+      "title": "I denne søde juletid",
+      "author": "H. A. Brorson",
+      "year": "1732",
+      "lyrics": [
+        {
+          "number": 1,
+          "text": "I denne søde juletid\ntør man sig ret fornøje\nog bruge al sin kunst og flid,\nGuds nåde at ophøje,\nved den, som er i krybben lagt,\nvi vil af ganske sjælemagt\ni ånden os forlyste,\ndin lov skal høres, frelsermand,\nså vidt og bredt i verdens land',\nat jorden den skal ryste."
+        },
+        {
+          "number": 2,
+          "text": "En liden søn af Davids rod,\nsom er og Gud tillige,\nfor verdens synders skyld forlod\nsit søde himmerige,\ndet var ham svart at tænke på,\nat verden skulle undergå,\ndet skar ham i hans hjerte,\ni sådan hjertens kærlighed\nhan kom til os på jorden ned\nat lindre vores smerte."
+        },
+        {
+          "number": 3,
+          "text": "Vor tak vi vil frembære da,\nendskønt den er kun ringe,\nhosianna og halleluja\nskal alle vegne klinge.\nGuds ark er kommen i vor lejr!\nthi sjunge vi om fryd og sejr,\nmens hjertet sig kan røre,\nvi sjunge om den søde fred,\nat helvede skal skælve ved\nvor julesang at høre."
+        },
+        {
+          "number": 4,
+          "text": "Gud er nu ikke længer vred,\ndet kan vi deraf vide,\nat han har sendt sin søn herned,\nfor verdens synd at lide.\nDet vorde vidt og bredt bekendt,\nat Gud sin søn for os har sendt\ntil jammer, ve og våde,\nhvo ville da ej være fro,\nog lade al sin sorg bero\npå Jesu søde nåde?"
+        },
+        {
+          "number": 5,
+          "text": "Som natten aldrig er så sort,\nden jo for solen svinder,\nså farer al min kummer bort,\nnår jeg mig ret besinder:\nat Gud så hjertens inderlig\naf evighed har elsket mig\nog er min broder vorden,\njeg aldrig glemmer disse ord,\nsom klingede i engle-kor:\nNu er der fred på jorden!"
+        },
+        {
+          "number": 6,
+          "text": "Og blandes end min frydesang\nmed gråd og dybe sukke,\nså skal dog korsets hårde tvang\nmig aldrig munden lukke.\nNår hjertet sidder mest beklemt,\nda bliver frydens harpe stemt,\nat den kan bedre klinge,\nog knuste hjerter føle bedst,\nhvad denne store frydefest\nfor glæde har at bringe."
+        },
+        {
+          "number": 7,
+          "text": "Halleluja, vor strid er endt,\nhvo ville mere klage?\nHvo ville mere gå bespændt\ni disse fryde-dage?\nSyng højt i sky, Guds kirkeflok:\nHalleluja, nu har jeg nok,\nden fryd har ingen lige,\nhalleluja, halleluja,\nGuds søn er min, jeg vil herfra\nmed ham til himmerige."
+        }
+      ],
+      "melody": "i_denne_sode",
+      "audio": "i_denne_sode.mp3",
+      "tags": [
+        "klassiske_salmer"
+      ],
+      "popular": false
+    },
+    {
+      "id": 17,
+      "title": "Ind under jul, hvor er det trist",
+      "author": "Jonas Lie",
+      "year": "1865",
+      "lyrics": [
+        {
+          "number": 1,
+          "text": "Ind under jul, hvor er det trist,\nsnefog og kulde og korte dage;\nsindet bøjer sig ned til sidst,\nvéd ikke, hvor det skal modet tage;\nmindre og mindre af dag det lyser,\nhjertet i kulde og mishåb gyser,\nkommer ej jul?"
+        },
+        {
+          "number": 2,
+          "text": "Året, som stod ved sankte Hans\nlyst mellem blomster i sommerdagen,\nnu er det fattigt på sol og glans,\nligger og sygner på sneens lagen,\nfryser og føler, dets kraft er omme, -\nså må det være, før jul kan komme.\nKommer ej jul?"
+        },
+        {
+          "number": 3,
+          "text": "Sådan stred verden en vinter hård,\nlængtes med soltrang i hjertegrunden,\nstred med en vinter på tusind år,\ntænkte, den skulde til våren vunden.\nMen da den følte, dens kraft var omme,\nda først lod herren sin sol nedkomme,\nda først kom jul."
+        },
+        {
+          "number": 4,
+          "text": "Midt udi mørket og jordens kuld',\nmedens vor sol er ved at dale,\nstiger Vorherres op som jul,\nbli'r det sankt Hans i himlens sale;\nnetop som jord ej mer kan råde,\nkommer et frelsens væld af nåde,\nså kommer jul."
+        }
+      ],
+      "melody": "",
+      "audio": "",
+      "tags": [
+        "klassiske_salmer"
+      ],
+      "popular": false
+    },
+    {
+      "id": 18,
+      "title": "Julebudet til dem, der bygge",
+      "author": "Chr. Hostrup",
+      "year": "1881",
+      "lyrics": [
+        {
+          "number": 1,
+          "text": "Julebudet til dem, der bygge\nher i mørket og dødens skygge,\ndet er det lys, som, aldrig slukt,\njager det stigende mulm på flugt,\nåbner udsigten fra det lave,\ntrøster mildelig mellem grave."
+        },
+        {
+          "number": 2,
+          "text": "Julebudet i vinterens vånde,\ndet er Gud faders varme ånde,\nmenneskefaldet til frelse vendt,\nmenneskets adel på ny erkendt,\nhjertets ret til at kæmpe og vinde\nevig slået fast trods hver en fjende."
+        },
+        {
+          "number": 3,
+          "text": "Julebud under storm og torden\nmelder og giver fred på jorden,\nfred til at stride vor strid med mod,\nfred til at vente på enden god,\nhøjt under medbør og dybt i sorgen,\nfred for både i går og i morgen."
+        },
+        {
+          "number": 4,
+          "text": "Julebudet til dem, der græde,\ndet er vældet til evig glæde.\nGlæd dig da kun, du menneskesjæl,\nstinger end ormen endnu din hæl!\nFavn kun trøstig, hvad Gud har givet,\nløft dit hoved og tak for livet!"
+        }
+      ],
+      "melody": "julebudet",
+      "audio": "julebudet.mp3",
+      "tags": [
+        "klassiske_salmer"
+      ],
+      "popular": false
+    },
+    {
+      "id": 19,
+      "title": "Julen har bragt velsignet bud",
+      "author": "B.S. Ingemann",
+      "year": "1839",
+      "lyrics": [
+        {
+          "number": 1,
+          "text": "Julen har bragt velsignet bud;\nnu glædes gamle og unge:\nhvad englene sang i verden ud,\nnu alle små børn skal sjunge.\nGrenen fra livets træ står skønt\nmed lys som fugle på kviste.\nDet barn, som sig glæder fromt og kønt,\nskal aldrig den glæde miste."
+        },
+        {
+          "number": 2,
+          "text": "Glæden er jordens gæst i dag\nmed himmelkongen den lille.\nDu fattige spurv, flyv ned fra tag\nmed duen til julegilde.\nDans, lille barn på moders skød, \nen dejlig dag er oprunden;\ni dag blev vor kære Frelser fød\nog paradisvejen funden."
+        },
+        {
+          "number": 3,
+          "text": "Frelseren selv var barn som vi,\ni dag han lå i sin vugge.\nDen have, Guds engle flyve i,\nvil Jesus for os oplukke.\nHimmerigs konge blandt os bor,\nhan juleglæden os bringer.\nHan favner hver barnesjæl på jord\nog lover os englevinger."
+        }
+      ],
+      "melody": "julen_har_bragt",
+      "audio": "julen_har_bragt.mp3",
+      "tags": [
+        "klassiske_salmer"
+      ],
+      "popular": false
+    },
+    {
+      "id": 20,
+      "title": "Julen har englelyd",
+      "author": "N. F. S. Grundtvig",
+      "year": "1837",
+      "lyrics": [
+        {
+          "number": 1,
+          "text": "Julen har englelyd,\nvi med fryd\nos barnlig på Gud Fader\nforlader.\nVi var i nød så længe,\ndog hørte han vor bøn,\nhan ved, hvortil vi trænge,\nvor frelser blev Guds Søn.\nThi vil vi alle sjunge\nmed hjerte og med tunge:\net ære være Gud\nfor sit julebud!"
+        },
+        {
+          "number": 2,
+          "text": "Ret i en salig tid\nkom han hid.\nTil levende og døde\ngenløde\nde ord, der for så vide\ntil alle tider hen\nom ham, som tog vor kvide\nog gav os fryd igen,\ngik ned for os i døden,\nsom sol i aftenrøden,\nog stod i morgengry\nop for os på ny."
+        },
+        {
+          "number": 3,
+          "text": "Sorg er til glæde vendt,\nklagen endt.\nVor glæde skal hver tunge\nudsjunge.\nSyng med Guds engleskare\npå Jesu fødselsdag\nom fred trods nød og fare\nGud Faders velbehag,\nsom vil al sorgen vende\ntil glæde uden ende,\nbær os på børnevis\nind i paradis."
+        }
+      ],
+      "melody": "julen_har_englelyd",
+      "audio": "julen_har_englelyd.mp3",
+      "tags": [
+        "klassiske_salmer"
+      ],
+      "popular": false
+    },
+    {
+      "id": 21,
+      "title": "Kimer, I klokker",
+      "author": "N.F.S. Grundtvig",
+      "year": "1856",
+      "lyrics": [
+        {
+          "number": 1,
+          "text": "Kimer, I klokker, ja kimer før dag i det dunkle\nTindrer, I stjerner, som englenes øjne kan funkle\nFred kom til jord,\nHimmelens fred med Guds Ord.\næren er Guds i det høje."
+        },
+        {
+          "number": 2,
+          "text": "Julen er kommen med solhverv for hjerterne bange\njul med Gudsbarnet i svøb, under englenes sange,\nkommer fra Gud,\nbringer os glædskabens bud.\næren er Guds i det høje!"
+        },
+        {
+          "number": 3,
+          "text": "Synger og danser og klapper i eders småhænder,\nmenneskebørnene alle til jorderigs ender!\nFødt er i dag\nbarnet til Guds velbehag.\næren er Guds i det høje!"
+        }
+      ],
+      "melody": "kimer_i_klokker",
+      "audio": "kimer_i_klokker.mp3",
+      "tags": [
+        "klassiske_salmer"
+      ],
+      "popular": false
+    },
+    {
+      "id": 22,
+      "title": "Lad det klinge sødt i sky",
+      "author": "N. F. S. Grundtvig",
+      "year": "1837",
+      "lyrics": [
+        {
+          "number": 1,
+          "text": "Lad det klinge sødt i sky:\nLovet være kongen ny,\nSions konge barnebly!\nHan kom til jord,\nsom os profeten spå'de.\nEja, eja!\nNu er sket til jordens held,\nhvad os meldte Gabriel,\nGuds engel fin:\nFødt er herren af en mø,\nog vi ej fødes til at dø.\nGud med os, Immanuel,\nImmanuel!"
+        },
+        {
+          "number": 2,
+          "text": "Synger med os, alle små!\nBørn i vugge! stammer på,\nhvad selv engle knap forstå!\nHan kom til jord,\nsom os profeten spå'de.\nEja, eja!\nNu er sket til jordens held,\nhvad os meldte Gabriel,\nGuds engel fin:\nFødt er herren af en mø,\nog vi ej fødes til at dø.\nGud med os, Immanuel,\nImmanuel!"
+        },
+        {
+          "number": 3,
+          "text": "Lad det spørges trindt om land:\nFødt er os en frelsermand,\nJesus Kristus hedder han!\nHan kom til jord,\nsom os profeten spå'de.\nEja, eja!\nNu er sket til jordens held,\nhvad os meldte Gabriel,\nGuds engel fin:\nFødt er herren af en mø,\nog vi ej fødes til at dø.\nGud med os, Immanuel,\nImmanuel!"
+        }
+      ],
+      "melody": "lad_det_klinge",
+      "audio": "lad_det_klinge.mp3",
+      "tags": [
+        "klassiske_salmer"
+      ],
+      "popular": false
+    },
+    {
+      "id": 23,
+      "title": "Mit hjerte altid vanker",
+      "author": "H. A. Brorson",
+      "year": "1732",
+      "lyrics": [
+        {
+          "number": 1,
+          "text": "Mit hjerte altid vanker\ni Jesu føderum,\ndid samles mine tanker\ni deres hovedsum.\nDer er min længsel hjemme,\nder har min tro sin skat\nJeg kan dig aldrig glemme,\ndu søde julenat!"
+        },
+        {
+          "number": 2,
+          "text": "Men ak, hvad skal jeg sige,\nnår jeg vil tænke på,\nat Gud af Himmerige\ni stalden ligge må,\nat Himlens fryd og ære,\ndet levende Guds Ord,\nskal så foragtet være\npå denne slemme jord!"
+        },
+        {
+          "number": 3,
+          "text": "En perle, der forgættes,\nså nøje ledes op,\nden blanke demant sættes\ni gylden krones top.\nMan kaster ej en drue\nblandt tørre grene ned,\nskal jeg min Gud da skue\ni sådan usselhed?"
+        },
+        {
+          "number": 4,
+          "text": "Hvi skulle herresale\nej for dig prydet stå?\nDu havde at befale,\nhvad end du peged på!\nHvi lod du dig ej svøbe\ni lyset som et bånd\nog jordens konger løbe\nat kysse på din hånd?"
+        },
+        {
+          "number": 5,
+          "text": "Hvi lod du ej udspænde\nen himmel til dit telt\nog stjernefakler brænde,\ndu store himmelhelt?\nHvi lod sig ej til syne\nen mægtig englevagt,\nsom dig i silkedyne\nså prægtig burde lagt?"
+        },
+        {
+          "number": 6,
+          "text": "Nej, Jesus får sit leje\ni denne gode jul,\nhvor betlere de pleje\nat lægge sig i skjul.\nDet var og ej hans eget,\ndet hø, hvori han lå,\nhan havde ej så meget,\nhan kunne ligge på."
+        },
+        {
+          "number": 7,
+          "text": "En spurv dog har sin rede\nog sikre hvilebo,\nen svale ej tør lede\nom nattely og ro,\nen løve véd sin hule,\nhvor den sin ro kan få:\nskal sig min frelser skjule\ni fremmed stald på strå?"
+        },
+        {
+          "number": 8,
+          "text": "Ak, kom, jeg vil oplukke\nmit hjerte, sjæl og sind\nmed tusind længselssukke,\nkom, Jesus, kom her ind!\nDet er ej fremmed bolig,\ndu har den dyre købt,\nher skal du blive trolig\ni kærligheden svøbt."
+        }
+      ],
+      "melody": "mit_hjerte",
+      "audio": "mit_hjerte.mp3",
+      "tags": [
+        "klassiske_salmer"
+      ],
+      "popular": false
+    },
+    {
+      "id": 24,
+      "title": "Nu er det jul igen",
+      "author": "Traditionel",
+      "year": "ukendt",
+      "lyrics": [
+        {
+          "number": 1,
+          "text": "||:Nu’ det jul igen og\nnu’ det jul igen\nog julen varer li’ til påske :||"
+        },
+        {
+          "number": 2,
+          "text": "||:Nej det’ ikke sandt,\nnej det ikke sandt,\nfor ind imellem kommer fasten.:||"
+        }
+      ],
+      "melody": "",
+      "audio": "",
+      "tags": [
+        "rundt_om_traet",
+        "boerne"
+      ],
+      "popular": true
+    },
+    {
+      "id": 25,
+      "title": "Nu har vi altså jul igen",
+      "author": "Holger Buchhave",
+      "year": "1956",
+      "lyrics": [
+        {
+          "number": 1,
+          "text": "Nu har vi altså jul igen, der la´r sig ikke skjule\nog vi er vældig med på den, vi snakker kun om jule\nom julesne og julegran og julelys og gaver\nog julefest og julemad og julestads vi laver.\nJa, hvor man end sig vender hen, så er det jul og jul igen\nog jul og jul og jul og jul og jul igen."
+        },
+        {
+          "number": 2,
+          "text": "Om julekort og julespøg og mosters julebagen,\nog at man bliver julesløj på tredie juledagen\nman være nok så juleglad, når juletræet stråler\nden alt for gode julemad man ikke længere tåler.\nJa, hvor man end sig vender hen, så er det jul og jul igen\nog jul og jul og jul og jul og jul igen."
+        },
+        {
+          "number": 3,
+          "text": "Nej, gåsesteg og risengrød og klejner, limonade\nog marcipan og figenbrød, konfekt og chokolade\nog julekage med sukat og mandler og rosiner,\ndet må og skal som resultat gi´ julemavepiner.\nJa, hvor man end sig vender hen, så er det jul og jul igen\nog jul og jul og jul og jul og jul igen."
+        }
+      ],
+      "melody": "",
+      "audio": "",
+      "tags": [
+        "rundt_om_traet",
+        "klassiske_salmer"
+      ],
+      "popular": false
+    },
+    {
+      "id": 26,
+      "title": "Nu har vi jul igen",
+      "author": "Mads Hansen",
+      "year": "????",
+      "lyrics": [
+        {
+          "number": 1,
+          "text": "Nu har vi jul igen,\nog nu har vi jul igen,\nog julen varer ved til påske,\n- nu har vi jul igen,\n- og nu har vi jul igen,\n- og julen varer ved til påske.\nNu har vi slædevej,\nog nu kommer du til mig,\nog du skal blive her så længe,\n- nu har vi slædevej,\n- og nu kommer du til mig,\n- og du skal blive her så længe."
+        },
+        {
+          "number": 2,
+          "text": "Nu har vi jul igen,\nog nu har vi jul igen,\nog julen varer ved til påske,\n- nu har vi jul igen,\n- og nu har vi jul igen,\n- og julen varer ved til påske.\nNu har vi risengrød\nog klejner og hvedebrød,\nog vi har nok til mange tider,\n- nu har vi risengrød\n- og klejner og hvedebrød,\n- og vi har nok til mange tider."
+        },
+        {
+          "number": 3,
+          "text": "Nu har vi jul igen,\nog nu har vi jul igen,\nog julen varer ved til påske,\n- nu har vi jul igen,\n- og nu har vi jul igen,\n- og julen varer ved til påske.\nVi har vor juleleg,\nog fuglen sit havreneg,\nog glæden hun skal vare længe,\n- vi har vor juleleg,\n- og fuglen sit havreneg,\n- og glæden hun skal vare længe."
+        },
+        {
+          "number": 4,
+          "text": "Nu har vi jul igen,\nog nu har vi jul igen,\nog julen varer ved til påske,\n- nu har vi jul igen,\n- og nu har vi jul igen,\n- og julen varer ved til påske.\nNu har vi klokkelyd,\nog nu har vi julefryd,\nog det skal ingen ende have,\n- nu har vi klokkelyd,\n- og nu har vi julefryd,\n- og det skal ingen ende have."
+        },
+        {
+          "number": 5,
+          "text": "Nu har vi jul igen,\nog nu har vi jul igen,\nog julen varer ved til påske,\n- nu har vi jul igen,\n- og nu har vi jul igen,\n- og julen varer ved til påske.\nNu har vi kirkegang,\nog nu har vi julesang,\nog julen varer ved til påske,\n- nu har vi kirkegang,\n- og nu har vi julesang,\n- og julen varer ved til påske."
+        }
+      ],
+      "melody": "",
+      "audio": "",
+      "tags": [
+        "rundt_om_traet",
+        "klassiske_salmer"
+      ],
+      "popular": false
+    },
+    {
+      "id": 27,
+      "title": "På loftet sidder nissen",
+      "author": "Margrethe Munthe",
+      "year": "????",
+      "lyrics": [
+        {
+          "number": 1,
+          "text": "På loftet sidder nissen med sin julegrød,\nsin julegrød, så god og sød,\nhan nikker, og han spiser, og han er så glad\nfor julegrød er hans bedste mad.\nMen rundt omkring står alle de små rotter,\nog de skotter, og de skotter:\n\"Vi vil så gerne ha' lidt julegodter,\"\nog de danser, danser rundt i ring."
+        },
+        {
+          "number": 2,
+          "text": "Men nissefar han truer med sin store ske:\n\"Vil I nu se at kom' af sted,\nfor jeg vil ha' min julegrød i ro og fred,\nog ingen, ingen vil jeg dele med.\"\nMen rotterne de hopper, og de danser,\nog de svinser, og de svanser,\nde kikker efter grøden, og de standser,\nog de står om nissen tæt i ring."
+        },
+        {
+          "number": 3,
+          "text": "Men nissefar han er en lille hidsigprop,\nog med sin krop han gør et hop:\n\"Jeg henter katten, hvis I ikke holder op,\nnår katten kommer, skal det nok bli' stop.\"\nSå bliver alle rotterne så bange,\nåh, så bange, åh, så bange,\nde vender sig og danser et par gange,\nog en, to, tre, så er de væk!"
+        }
+      ],
+      "melody": "pa_loftet",
+      "audio": "pa_loftet.mp3",
+      "tags": [
+        "boerne",
+        "moderne"
+      ],
+      "popular": true
+    },
+    {
+      "id": 28,
+      "title": "Sikken voldsom trængsel og alarm",
+      "author": "Peter Faber",
+      "year": "1848",
+      "lyrics": [
+        {
+          "number": 1,
+          "text": "Sikken voldsom trængsel og alarm,\ndet er koldt, og man må gå sig varm.\nLygten tændes klokken fire alt,\ndet skal være aften med gevalt.\nMidt på gaden sælges træer og frugt,\nse butikken, hvor den stråler smukt!\nVarer kan man få i tusindvis,\ntænk Dem bare, under indkøbspris.\npris, pris, pris, pris, pris, pris,\ntænk Dem bare, under indkøbspris,\npris, pris, pris, pris, pris, pris,\ntænk Dem bare, under indkøbspris!"
+        },
+        {
+          "number": 2,
+          "text": "Pyntet smukt af en usynlig hånd\nstår nu træet der med lys og bånd.\nDøren åbnes, og man strømmer ind,\nkredsen sluttes med begejstret sind.\nBørnene, de hoppe rask af sted,\nbedstefader, han er også med;\nlad os tage del i deres sang,\nbrødre, vi var også børn engang.\ngang, gang, gang, gang, gang, gang,\nbrødre, vi var også børn engang,\ngang, gang, gang, gang, gang, gang\nbrødre, vi var også børn engang."
+        },
+        {
+          "number": 3,
+          "text": "Juleaften, oh hvor er du sød,\nså skal alle folk ha' risengrød -\næbleskiven bliver flittigt vendt,\ngåsestegen er til bageren sendt.\nBonden sidder tidligt ved sit fad,\nsikken Guds velsignelse af mad;\nlænkehunden selv får dobbelt sul,\nden skal også vide, det er jul.\njul, jul, jul, jul, jul, jul,\nden skal også vide, det er jul,\njul, jul, jul, jul, jul, jul\nden skal også vide, det er jul."
+        },
+        {
+          "number": 4,
+          "text": "Når man ikke er en doven krop,\nstår man julemorgen tidlig op.\nKlokken kimer, gaden er så glat,\nkirken lyser i den stille nat.\nIndenfor er sang og festlig fred,\nog man føler sig så vel derved,\nallerhelst når præk'nen ikke dur\nthi så får man sig en lille lur!\nlur, lur, lur, lur, lur, lur,\nthi så får man sig en lille lur,\nlur, lur, lur, lur, lur, lur\nthi så får man sig en lille lur."
+        },
+        {
+          "number": 5,
+          "text": "Du, som skænkte os den skønne fest,\nhvad der båder os, det ved du bedst.\ndog har jeg det håb, at før jeg dør \ndu ej nægter mig en vis favør:\nDrej kun universet helt omkring,\nvend kun op og ned på alle ting,\njorden med, - thi den er falsk og hul, -\nrør blot ikke ved min gamle jul!\nJul, jul, jul, jul, jul, jul,\nrør blot ikke ved min gamle jul!\nJul, jul, jul, jul, jul, jul\nrør blot ikke ved min gamle jul!"
+        }
+      ],
+      "melody": "sikken_voldsom",
+      "audio": "sikken_voldsom.mp3",
+      "tags": [
+        "boerne",
+        "moderne"
+      ],
+      "popular": false
+    },
+    {
+      "id": 29,
+      "title": "Velkommen igen, Guds engle små",
+      "author": "N. F. S. Grundtvig",
+      "year": "1825",
+      "lyrics": [
+        {
+          "number": 1,
+          "text": "Velkommen igen, Guds engle små,\nfra høje himmelsale,\nmed dejlige solskinsklæder på,\ni jordens skyggedale!\nTrods klingrende frost godt år I spå\nfor fugl og sæd i dvale!"
+        },
+        {
+          "number": 2,
+          "text": "Vel mødt under sky på kirkesti,\npå sne ved midnatstide!\nUdbære vor jul ej nænner I,\nderpå tør nok vi lide.\nO, ganger dog ej vor dør forbi,\nos volder ej den kvide!"
+        },
+        {
+          "number": 3,
+          "text": "Vor hytte er lav og så vor dør,\nkun armod er derinde,\nmen gæstet I har en hytte før,\ndet drages vi til minde.\nEr kruset af ler, og kagen tør,\nderi sig engle finde!"
+        },
+        {
+          "number": 4,
+          "text": "Med venlige øjne himmelblå,\ni vugger og i senge,\nvi puslinger har i hver en vrå,\nsom blomster gro i enge.\nO, synger for dem, som lærker slå,\nsom hørt de har ej længe!"
+        },
+        {
+          "number": 5,
+          "text": "Så drømme de sødt om Bethlehem,\nog er det end forblommet,\nde drømme dog sandt om barnets hjem,\nsom lå i krybberummet.\nDe drømme, de lege jul med dem,\nhvis sang de har fornummet!"
+        },
+        {
+          "number": 6,
+          "text": "Da vågne de mildt i morgengry\nog tælle mer ej timer!\nDa høre vi julesang på ny,\nsom sig med hjertet rimer.\nDa klinger det sødt i højen sky,\nnår juleklokken kimer!"
+        },
+        {
+          "number": 7,
+          "text": "Da vandre Guds engle op og ned\npå salmens tonestige!\nDa byder Vorherre selv Guds fred!\ntil dem, den efterhige!\nDa åbner sig himlens borge-led,\nda kommer ret Guds rige!"
+        },
+        {
+          "number": 8,
+          "text": "O, måtte vi kun den glæde se,\nfør vore øjne lukkes!\nDa skal, som en barnemoders vé,\nvor smerte sødt bortvugges!\nVor fader i himlen! lad det ske!\nlad julesorgen slukkes!"
+        }
+      ],
+      "melody": "velkommen_igen",
+      "audio": "velkommen_igen.mp3",
+      "tags": [
+        "klassiske_salmer"
+      ],
+      "popular": false
+    },
+    {
+      "id": 30,
+      "title": "Vær velkommen, Herrens år,",
+      "author": "N. F. S. Grundtvig",
+      "year": "1849",
+      "lyrics": [
+        {
+          "number": 1,
+          "text": "Vær velkommen, Herrens år,\nog velkommen herhid!\nJulenat, da Vorherre blev fød,\nda tændte sig lyset i mørkets skød.\nVelkommen, nytår, og velkommen her!"
+        },
+        {
+          "number": 2,
+          "text": "Vær velkommen, Herrens år,\nog velkommen herhid!\nPåskemorgen, da Herren opstod,\nda livstræet fæsted i graven rod.\nVelkommen, nytår, og velkommen her!"
+        },
+        {
+          "number": 3,
+          "text": "Vær velkommen, Herrens år,\nog velkommen herhid!\nPinsedag, da Guds Ånd kom herned,\nda nedsteg Guds kraft til vor skrøbelighed.\nVelkommen, nytår, og velkommen her!"
+        },
+        {
+          "number": 4,
+          "text": "Vær velkommen, Herrens år,\nog velkommen herhid!\nHerrens år med vor Guds velbehag\nnu bringer os glæde hver Herrens dag.\nVelkommen, nytår, og velkommen her!"
+        }
+      ],
+      "melody": "var_velkommen",
+      "audio": "vaer_velkommen.mp3",
+      "tags": [
+        "klassiske_salmer"
+      ],
+      "popular": false
+    }
+  ]
+}
